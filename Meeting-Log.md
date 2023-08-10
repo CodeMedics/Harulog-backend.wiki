@@ -1,1 +1,1 @@
-- Meeting Log #1
+- [[Meeting Log #1|https://github.com/CodeMedics/Harulog-backend/discussions/2]]
